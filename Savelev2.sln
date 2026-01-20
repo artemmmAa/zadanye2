@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33530.505
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Savelev2", "Savelev2\Savelev2.csproj", "{DCEA995D-27DD-4FC2-AF93-E9855F6D8BDA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCEA995D-27DD-4FC2-AF93-E9855F6D8BDA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCEA995D-27DD-4FC2-AF93-E9855F6D8BDA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCEA995D-27DD-4FC2-AF93-E9855F6D8BDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCEA995D-27DD-4FC2-AF93-E9855F6D8BDA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0A85EB40-CF32-4B5D-8783-EB0E0661B7DE}
+	EndGlobalSection
+EndGlobal
